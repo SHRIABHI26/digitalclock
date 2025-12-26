@@ -1,0 +1,188 @@
+/* Modern Digital Clock Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+}
+
+.header {
+    background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.date {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+section {
+    padding: 30px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section h2 {
+    color: #4facfe;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.time-display {
+    font-size: 3rem;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    font-family: 'Courier New', monospace;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #4facfe;
+}
+
+.calendar {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.calendar-header {
+    background: #4facfe;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+
+.day-name {
+    background: #e3f2fd;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    color: #1976d2;
+    border-right: 1px solid #e0e0e0;
+}
+
+.day-name:last-child {
+    border-right: none;
+}
+
+.day {
+    padding: 15px 10px;
+    text-align: center;
+    border-right: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.day.empty {
+    background: #fafafa;
+}
+
+.day.today {
+    background: #4facfe;
+    color: white;
+    font-weight: bold;
+}
+
+.day:nth-child(7n) {
+    border-right: none;
+}
+
+.world-clock {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.city-time {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.city-time:hover {
+    transform: translateY(-2px);
+}
+
+.city-name {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.city-time-display {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4facfe;
+    font-family: 'Courier New', monospace;
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .time-display {
+        font-size: 2rem;
+    }
+
+    .container {
+        margin: 10px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .world-clock {
+        grid-template-columns: 1fr;
+    }
+}
